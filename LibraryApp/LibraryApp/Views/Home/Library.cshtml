@@ -1,0 +1,59 @@
+﻿@{
+    ViewData["Title"] = "LibraryApp";
+}
+
+<div class="container text-center mt-5">
+    <h1 class="display-4 mb-4">Welcome to Library App</h1>
+
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+        <div class="col">
+            <a href="@Url.Action("Index", "Biblioteca")" class="btn btn-primary w-100 py-3">
+                <i class="fas fa-building fa-2x mb-2"></i><br />
+                Biblioteca
+            </a>
+        </div>
+        <div class="col">
+            <a href="@Url.Action("Index", "Estados")" class="btn btn-success w-100 py-3">
+                <i class="fas fa-flag fa-2x mb-2"></i><br />
+                Estados
+            </a>
+        </div>
+        <div class="col">
+            <a href="@Url.Action("Index", "Estudiantes")" class="btn btn-custom-cyan w-100 py-3">
+                <i class="fas fa-user-graduate fa-2x mb-2"></i><br />
+                Estudiantes
+            </a>
+        </div>
+
+        <div class="col">
+            <a href="@Url.Action("Index", "Existencias")" class="btn btn-danger w-100 py-3">
+                <i class="fas fa-boxes fa-2x mb-2"></i><br />
+                Existencias
+            </a>
+        </div>
+        <div class="col">
+            <a href="@Url.Action("Index", "Generos")" class="btn btn-info w-100 py-3 text-white">
+                <i class="fas fa-theater-masks fa-2x mb-2"></i><br />
+                Géneros
+            </a>
+        </div>
+        <div class="col">
+            <a href="@Url.Action("Index", "Libros")" class="btn btn-custom-indigo w-100 py-3">
+                <i class="fas fa-book fa-2x mb-2"></i><br />
+                Libros
+            </a>
+        </div>
+        <div class="col">
+            <a href="@Url.Action("Index", "Moras")" class="btn btn-custom-orange w-100 py-3">
+                <i class="fas fa-money-bill-wave fa-2x mb-2"></i><br />
+                Moras
+            </a>
+        </div>
+        <div class="col">
+            <a href="@Url.Action("Index", "Prestamos")" class="btn btn-custom-teal w-100 py-3">
+                <i class="fas fa-handshake fa-2x mb-2"></i><br />
+                Préstamos
+            </a>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,108 @@
+html {
+font-size: 14px;
+}
+
+@media (min-width: 768px) {
+html {
+    font-size: 16px;
+}
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+position: relative;
+min-height: 100%;
+}
+
+body {
+margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+color: var(--bs-secondary-color);
+text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+text-align: start;
+}
+
+/*  */
+/* Icono más pequeño */
+.navbar .fa-book {
+    font-size: 2rem; /* Puedes ajustar esto */
+    margin-right: 10px;
+    color: #fff; /* Azul Bootstrap por defecto, cámbialo si quieres otro color */
+}
+/* Cambiar color de fondo del navbar */
+.navbar-custom {
+    background-color: rgb(5,4,51) !important; /* Gris oscuro */
+}
+    /* Cambiar color del texto a blanco */
+    .navbar-custom .navbar-brand,
+    .navbar-custom .nav-link {
+        color: white !important;
+    }
+/*  */
+.btn-custom-indigo {
+background-color: #4B0082;
+color: white;
+}
+
+.btn-custom-indigo:hover {
+    background-color: #3a006b;
+    color: white;
+}
+
+.btn-custom-orange {
+background-color: #fd7e14;
+color: white;
+}
+
+.btn-custom-orange:hover {
+    background-color: #e56705;
+    color: white;
+}
+
+
+.btn-custom-teal {
+background-color: #008080;
+color: white;
+}
+
+.btn-custom-teal:hover {
+background-color: #006666;
+color: white;
+}
+
+.btn-custom-cyan {
+background-color: #17a2b8;
+color: white;
+}
+
+.btn-custom-cyan:hover {
+    background-color: #128293;
+    color: white;
+}
+/* footer */
+.footer-custom {
+    background-color: rgb(5,4,51); /* Igual que el navbar */
+    color: white;
+    text-align: center;
+}
+
+    .footer-custom a {
+        color: #ccc; /* Enlace más suave */
+        text-decoration: none;
+    }
+
+    .footer-custom img {
+        max-height: 40px;
+        margin-right: 10px;
+        vertical-align: middle;
+    }
+
+

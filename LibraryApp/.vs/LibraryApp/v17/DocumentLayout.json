@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aguil\\Desktop\\U\\2025C2\\EVALUACIONES\\Desarrollo-de-Software-Empresarial-DES104-G02L\\DESAFIO 1\\LibraryApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E639F300-FD02-4BC0-8FC3-87FD1A7B77BF}|LibraryApp\\LibraryApp.csproj|c:\\users\\aguil\\desktop\\u\\2025c2\\evaluaciones\\desarrollo-de-software-empresarial-des104-g02l\\desafio 1\\libraryapp\\libraryapp\\controllers\\prestamoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E639F300-FD02-4BC0-8FC3-87FD1A7B77BF}|LibraryApp\\LibraryApp.csproj|solutionrelative:libraryapp\\controllers\\prestamoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PrestamosController.cs",
+              "DocumentMoniker": "C:\\Users\\aguil\\Desktop\\U\\2025C2\\EVALUACIONES\\Desarrollo-de-Software-Empresarial-DES104-G02L\\DESAFIO 1\\LibraryApp\\LibraryApp\\Controllers\\PrestamosController.cs",
+              "RelativeDocumentMoniker": "LibraryApp\\Controllers\\PrestamosController.cs",
+              "ToolTip": "C:\\Users\\aguil\\Desktop\\U\\2025C2\\EVALUACIONES\\Desarrollo-de-Software-Empresarial-DES104-G02L\\DESAFIO 1\\LibraryApp\\LibraryApp\\Controllers\\PrestamosController.cs",
+              "RelativeToolTip": "LibraryApp\\Controllers\\PrestamosController.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T17:34:48.561Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

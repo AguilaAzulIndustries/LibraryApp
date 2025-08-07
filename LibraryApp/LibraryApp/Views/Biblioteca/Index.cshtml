@@ -1,0 +1,44 @@
+﻿@model IEnumerable<LibraryApp.Models.Biblioteca>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1 class="mb-4" style="color: rgb(5,4,51); font-weight: bold;">Lista de Bibliotecas</h1>
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <a asp-action="Create" class="btn btn-outline-success">➕ Crear Nueva</a>
+    <a asp-controller="Home" asp-action="Library" class="btn btn-outline-secondary">🏠 Volver al inicio</a>
+</div>
+
+<form asp-controller="Biblioteca" asp-action="Index" method="get" class="mb-4" style="max-width: 400px;">
+    <div class="input-group">
+        <input type="text" name="SearchString" class="form-control" placeholder="🔍 Buscar por código, autor, etc..." />
+        <button type="submit" class="btn btn-outline-primary">Filtrar</button>
+    </div>
+</form>
+
+<!-- Tabla estilizada -->
+<table class="table shadow-sm rounded" style="border-collapse: separate; border-spacing: 0; width: 100%; border: 1px solid #e0e0e0;">
+    <thead>
+        <tr style="background-color: rgb(5,4,51); color: white;">
+            <th style="padding: 12px; border-top-left-radius: 6px;">@Html.DisplayNameFor(model => model.Nombre)</th>
+            <th style="padding: 12px;">@Html.DisplayNameFor(model => model.Direccion)</th>
+            <th class="text-center" style="padding: 12px; border-top-right-radius: 6px;">Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr style="transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#f0f0f5';" onmouseout="this.style.backgroundColor='white';">
+                <td style="padding: 12px; border-top: 1px solid #e0e0e0;">@Html.DisplayFor(modelItem => item.Nombre)</td>
+                <td style="padding: 12px; border-top: 1px solid #e0e0e0;">@Html.DisplayFor(modelItem => item.Direccion)</td>
+                <td class="text-center" style="padding: 12px; border-top: 1px solid #e0e0e0;">
+                    <a class="btn btn-sm btn-outline-warning me-1" asp-action="Edit" asp-route-id="@item.Id">✏️ Editar</a>
+                    <a class="btn btn-sm btn-outline-info me-1" asp-action="Details" asp-route-id="@item.Id">🔍 Detalles</a>
+                    <a class="btn btn-sm btn-outline-danger" asp-action="Delete" asp-route-id="@item.Id">🗑️ Eliminar</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,63 @@
+﻿@model LibraryApp.Models.Prestamo
+
+@{
+    ViewData["Title"] = "Detalles del Préstamo";
+}
+
+<h1 class="mb-3" style="color: rgb(5,4,48); font-weight: bold;">Detalles del Préstamo</h1>
+
+<div class="card shadow-sm mb-4" style="max-width: 700px;">
+    <div class="card-body">
+        <h5 class="mb-3" style="color: rgb(5,4,48); font-weight: 600;">Información general</h5>
+        <hr style="border: 2px solid rgb(5,4,48); margin-top: 0; margin-bottom: 1rem;" />
+
+        <dl class="row mb-0">
+            <dt class="col-sm-4 fw-semibold text-secondary">
+                Fecha del Préstamo
+            </dt>
+            <dd class="col-sm-8 fs-6" style="color: rgb(5,4,48);">
+                @Html.DisplayFor(model => model.FechaPrestamo)
+            </dd>
+
+            <dt class="col-sm-4 fw-semibold text-secondary">
+                Fecha de Devolución
+            </dt>
+            <dd class="col-sm-8 fs-6" style="color: rgb(5,4,48);">
+                @Html.DisplayFor(model => model.FechaDevolucion)
+            </dd>
+
+            <dt class="col-sm-4 fw-semibold text-secondary">
+                Fecha de Registro
+            </dt>
+            <dd class="col-sm-8 fs-6" style="color: rgb(5,4,48);">
+                @Html.DisplayFor(model => model.FechaRegistro)
+            </dd>
+
+            <dt class="col-sm-4 fw-semibold text-secondary">
+                Estudiante
+            </dt>
+            <dd class="col-sm-8 fs-6" style="color: rgb(5,4,48);">
+                @Html.DisplayFor(model => model.Estudiante.Nombre) @Html.DisplayFor(model => model.Estudiante.Apellido)
+            </dd>
+
+            <dt class="col-sm-4 fw-semibold text-secondary">
+                Código de Barras
+            </dt>
+            <dd class="col-sm-8 fs-6" style="color: rgb(5,4,48);">
+                @Html.DisplayFor(model => model.Existencia.CodigoBarras)
+            </dd>
+
+            <dt class="col-sm-4 fw-semibold text-secondary">
+                Mora
+            </dt>
+            <dd class="col-sm-8 fs-6" style="color: rgb(5,4,48);">
+                @Html.DisplayFor(model => model.Mora.Descripcion)
+            </dd>
+        </dl>
+    </div>
+</div>
+
+<div class="d-flex gap-2" style="max-width: 700px;">
+    <a asp-action="Edit" asp-route-id="@Model?.Id" class="btn btn-outline-warning">✏️ Editar</a>
+    <a asp-action="Index" class="btn btn-outline-secondary">↩️ Volver a la lista</a>
+</div>

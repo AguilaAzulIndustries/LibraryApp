@@ -1,0 +1,51 @@
+﻿@model LibraryApp.Models.Libro
+
+@{
+    ViewData["Title"] = "Eliminar Libro";
+}
+
+<h1 class="mb-3" style="color: rgb(5,4,48); font-weight: bold;">Eliminar Libro</h1>
+
+<h4 class="mb-4" style="color: #555;">¿Estás seguro que deseas eliminar este libro?</h4>
+
+<div class="card shadow-sm mb-4" style="max-width: 800px;">
+    <div class="card-body">
+        <h5 class="mb-3" style="color: rgb(5,4,48); font-weight: 600;">Detalles</h5>
+        <hr style="border: 2px solid rgb(5,4,48); margin-top: 0; margin-bottom: 1rem;" />
+
+        <dl class="row mb-0">
+            <dt class="col-sm-4 fw-semibold text-secondary">@Html.DisplayNameFor(model => model.Titulo)</dt>
+            <dd class="col-sm-8 fs-5">@Html.DisplayFor(model => model.Titulo)</dd>
+
+            <dt class="col-sm-4 fw-semibold text-secondary">@Html.DisplayNameFor(model => model.Autor)</dt>
+            <dd class="col-sm-8 fs-5">@Html.DisplayFor(model => model.Autor)</dd>
+
+            <dt class="col-sm-4 fw-semibold text-secondary">@Html.DisplayNameFor(model => model.FechaPublicacion)</dt>
+            <dd class="col-sm-8 fs-5">@Html.DisplayFor(model => model.FechaPublicacion)</dd>
+
+            <dt class="col-sm-4 fw-semibold text-secondary">@Html.DisplayNameFor(model => model.ISBN)</dt>
+            <dd class="col-sm-8 fs-5">@Html.DisplayFor(model => model.ISBN)</dd>
+
+            <dt class="col-sm-4 fw-semibold text-secondary">@Html.DisplayNameFor(model => model.CantidadCopias)</dt>
+            <dd class="col-sm-8 fs-5">@Html.DisplayFor(model => model.CantidadCopias)</dd>
+
+            <dt class="col-sm-4 fw-semibold text-secondary">@Html.DisplayNameFor(model => model.FechaRegistro)</dt>
+            <dd class="col-sm-8 fs-5">@Html.DisplayFor(model => model.FechaRegistro)</dd>
+
+            <dt class="col-sm-4 fw-semibold text-secondary">@Html.DisplayNameFor(model => model.Descripcion)</dt>
+            <dd class="col-sm-8 fs-5" style="white-space: pre-line;">@Html.DisplayFor(model => model.Descripcion)</dd>
+
+            <dt class="col-sm-4 fw-semibold text-secondary">@Html.DisplayNameFor(model => model.Editorial)</dt>
+            <dd class="col-sm-8 fs-5">@Html.DisplayFor(model => model.Editorial)</dd>
+
+            <dt class="col-sm-4 fw-semibold text-secondary">Género</dt>
+            <dd class="col-sm-8 fs-5">@Html.DisplayFor(model => model.Genero.Nombre)</dd>
+        </dl>
+    </div>
+</div>
+
+<form asp-action="Delete" class="mb-3" style="max-width: 800px;">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger px-4 me-3">🗑️ Eliminar</button>
+    <a asp-action="Index" class="btn btn-outline-secondary">↩️ Volver a la lista</a>
+</form>

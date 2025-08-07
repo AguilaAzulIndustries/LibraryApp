@@ -1,0 +1,50 @@
+﻿@model LibraryApp.Models.Biblioteca
+
+@{
+    ViewData["Title"] = "Delete";
+}
+
+<h1 class="mb-3" style="color: rgb(5,4,48); font-weight: bold;">Eliminar Biblioteca</h1>
+
+<h4 class="mb-4" style="color: #555;">¿Estás seguro que quieres eliminar esta biblioteca?</h4>
+
+@if (!ViewData.ModelState.IsValid)
+{
+    <div class="alert alert-danger" role="alert">
+        <ul>
+            @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+            {
+                <li>@error.ErrorMessage</li>
+            }
+        </ul>
+    </div>
+}
+
+<div class="card shadow-sm mb-4" style="max-width: 600px;">
+    <div class="card-body">
+        <h5 class="mb-3" style="color: rgb(5,4,48); font-weight: 600;">Detalles</h5>
+        <hr style="border: 2px solid rgb(5,4,48); margin-top: 0; margin-bottom: 1rem;" />
+        <dl class="row mb-0">
+            <dt class="col-sm-4 fw-semibold text-secondary">
+                @Html.DisplayNameFor(model => model.Nombre)
+            </dt>
+            <dd class="col-sm-8 fs-5" style="color: rgb(5,4,48);">
+                @Html.DisplayFor(model => model.Nombre)
+            </dd>
+
+            <dt class="col-sm-4 fw-semibold text-secondary mt-3">
+                @Html.DisplayNameFor(model => model.Direccion)
+            </dt>
+            <dd class="col-sm-8 fs-5" style="color: rgb(5,4,48);">
+                @Html.DisplayFor(model => model.Direccion)
+            </dd>
+        </dl>
+    </div>
+</div>
+
+<form asp-action="Delete" class="mb-3" style="max-width: 600px;">
+    @Html.AntiForgeryToken()
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger px-4 me-3">🗑️ Eliminar</button>
+    <a asp-action="Index" class="btn btn-outline-secondary">↩️ Volver a la lista</a>
+</form>

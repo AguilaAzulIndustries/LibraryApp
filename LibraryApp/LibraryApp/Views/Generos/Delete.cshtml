@@ -1,0 +1,31 @@
+﻿@model LibraryApp.Models.Genero
+
+@{
+    ViewData["Title"] = "Eliminar Género";
+}
+
+<h1 class="mb-3" style="color: rgb(5,4,48); font-weight: bold;">Eliminar Género</h1>
+
+<h4 class="mb-4" style="color: #555;">¿Estás seguro que deseas eliminar este género?</h4>
+
+<div class="card shadow-sm mb-4" style="max-width: 600px;">
+    <div class="card-body">
+        <h5 class="mb-3" style="color: rgb(5,4,48); font-weight: 600;">Detalles</h5>
+        <hr style="border: 2px solid rgb(5,4,48); margin-top: 0; margin-bottom: 1rem;" />
+
+        <dl class="row mb-0">
+            <dt class="col-sm-4 fw-semibold text-secondary">
+                @Html.DisplayNameFor(model => model.Nombre)
+            </dt>
+            <dd class="col-sm-8 fs-5" style="color: rgb(5,4,48);">
+                @Html.DisplayFor(model => model.Nombre)
+            </dd>
+        </dl>
+    </div>
+</div>
+
+<form asp-action="Delete" class="mb-3" style="max-width: 600px;">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger px-4 me-3">🗑️ Eliminar</button>
+    <a asp-action="Index" class="btn btn-outline-secondary">↩️ Volver a la lista</a>
+</form>

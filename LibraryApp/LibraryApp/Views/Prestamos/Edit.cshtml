@@ -1,0 +1,54 @@
+﻿@model LibraryApp.Models.Prestamo
+
+@{
+    ViewData["Title"] = "Editar Préstamo";
+}
+
+<h1 class="mb-3" style="color: rgb(5,4,48); font-weight: bold;">Editar Préstamo</h1>
+
+<hr style="border: 2px solid rgb(5,4,48); margin-top: 0; margin-bottom: 1.5rem;" />
+
+<div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <form asp-action="Edit">
+                    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+                    <input type="hidden" asp-for="Id" />
+
+                    <div class="form-group mb-3">
+                        <label asp-for="FechaRegistro" class="form-label">Fecha de Registro</label>
+                        <input asp-for="FechaRegistro" type="date" class="form-control" />
+                        <span asp-validation-for="FechaRegistro" class="text-danger small"></span>
+                    </div>
+
+                    <div class="form-group mb-3">
+                        <label asp-for="EstudianteId" class="form-label">Estudiante</label>
+                        <select asp-for="EstudianteId" class="form-select" asp-items="ViewBag.EstudianteId"></select>
+                        <span asp-validation-for="EstudianteId" class="text-danger small"></span>
+                    </div>
+
+                    <div class="form-group mb-3">
+                        <label asp-for="ExistenciaId" class="form-label">Código de Barras</label>
+                        <select asp-for="ExistenciaId" class="form-select" asp-items="ViewBag.ExistenciaId"></select>
+                        <span asp-validation-for="ExistenciaId" class="text-danger small"></span>
+                    </div>
+
+                    <div class="form-group text-center mt-4">
+                        <input type="submit" value="Guardar" class="btn btn-outline-primary px-4" />
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="mt-3 text-center">
+    <a asp-action="Index" class="btn btn-link" style="color: rgb(5,4,48); font-weight: 500;">← Volver a la lista</a>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
